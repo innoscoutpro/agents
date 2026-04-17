@@ -251,9 +251,9 @@ jobs:
                     '- [ ] Consider blocking repeat offenders\n\n' +
                     '**Links:**\n' +
                     `- [View ${contentType} #${itemNumber}]` +
-                    `(https://github.com/${context.repo.owner}/` +
+                    `(https://git.innoscout.pro/${context.repo.owner}/` +
                     `${context.repo.repo}/` +
-                    (contentType === 'issue' ? 'issues' : 'pull') +
+                    (contentType === 'issue' ? 'issues' : 'pulls') +
                     `/${itemNumber})\n\n` +
                     'This alert was generated automatically by the ' +
                     'content moderation system.',
